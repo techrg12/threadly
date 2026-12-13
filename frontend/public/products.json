@@ -19,7 +19,9 @@
     ],
     "dressStyle": "Casual",
     "description": "Elevate your wardrobe with this classic black t-shirt. Crafted from premium, breathable fabric, it offers a soft feel and a perfect fit for a casual look.",
-    "short_description": "Lightweight and comfortable classic black t-shirt for a relaxed fit."
+    "short_description": "Lightweight and comfortable classic black t-shirt for a relaxed fit.",
+    "brand": "Versace",
+    "originalPrice": 56
   },
   {
     "id": 2,
@@ -39,7 +41,8 @@
     ],
     "dressStyle": "Casual",
     "description": "Stay cool and stylish with these casual denim shorts. Designed with comfort in mind, these shorts are perfect for active days, casual hangouts, or workouts.",
-    "short_description": "Breathable and easy-wear casual denim shorts designed for daily comfort."
+    "short_description": "Breathable and easy-wear casual denim shorts designed for daily comfort.",
+    "brand": "Zara"
   },
   {
     "id": 3,
@@ -62,7 +65,8 @@
     ],
     "dressStyle": "Formal",
     "description": "A smart addition to your collection, this oxford linen shirt features high-quality tailoring, a comfortable collar, and premium fabric suitable for formal occasions.",
-    "short_description": "Tailored and classy oxford linen shirt that elevates your style."
+    "short_description": "Tailored and classy oxford linen shirt that elevates your style.",
+    "brand": "Gucci"
   },
   {
     "id": 4,
@@ -84,7 +88,8 @@
     ],
     "dressStyle": "Casual",
     "description": "Keep cozy and trendy with this heavyweight hoodie black. Built with warm fleece lining, a comfortable hood, and ribbed cuffs, it is perfect for casual everyday wear.",
-    "short_description": "Cozy and warm heavyweight hoodie black with a premium finish."
+    "short_description": "Cozy and warm heavyweight hoodie black with a premium finish.",
+    "brand": "Prada"
   },
   {
     "id": 5,
@@ -104,7 +109,9 @@
     ],
     "dressStyle": "Casual",
     "description": "These slim fit blue jeans combine durability and style. With a modern fit and high-quality denim structure, they are an essential piece for any casual outfit.",
-    "short_description": "Stylish and sturdy slim fit blue jeans made from high-grade denim."
+    "short_description": "Stylish and sturdy slim fit blue jeans made from high-grade denim.",
+    "brand": "Calvin Klein",
+    "originalPrice": 119
   },
   {
     "id": 6,
@@ -126,7 +133,8 @@
     ],
     "dressStyle": "Gym",
     "description": "Stay cool and stylish with these gym training shorts. Designed with comfort in mind, these shorts are perfect for active days, gym hangouts, or workouts.",
-    "short_description": "Breathable and easy-wear gym training shorts designed for daily comfort."
+    "short_description": "Breathable and easy-wear gym training shorts designed for daily comfort.",
+    "brand": "Zara"
   },
   {
     "id": 7,
@@ -147,7 +155,8 @@
     ],
     "dressStyle": "Casual",
     "description": "Elevate your wardrobe with this striped polo t-shirt. Crafted from premium, breathable fabric, it offers a soft feel and a perfect fit for a casual look.",
-    "short_description": "Lightweight and comfortable striped polo t-shirt for a relaxed fit."
+    "short_description": "Lightweight and comfortable striped polo t-shirt for a relaxed fit.",
+    "brand": "Gucci"
   },
   {
     "id": 8,
@@ -169,7 +178,8 @@
     ],
     "dressStyle": "Party",
     "description": "A smart addition to your collection, this party wear satin shirt features high-quality tailoring, a comfortable collar, and premium fabric suitable for party occasions.",
-    "short_description": "Tailored and classy party wear satin shirt that elevates your style."
+    "short_description": "Tailored and classy party wear satin shirt that elevates your style.",
+    "brand": "Prada"
   },
   {
     "id": 9,
@@ -191,7 +201,9 @@
     ],
     "dressStyle": "Gym",
     "description": "Keep cozy and trendy with this sportswear fleece hoodie. Built with warm fleece lining, a comfortable hood, and ribbed cuffs, it is perfect for gym everyday wear.",
-    "short_description": "Cozy and warm sportswear fleece hoodie with a premium finish."
+    "short_description": "Cozy and warm sportswear fleece hoodie with a premium finish.",
+    "brand": "Calvin Klein",
+    "originalPrice": 94
   },
   {
     "id": 10,
@@ -212,7 +224,8 @@
     ],
     "dressStyle": "Casual",
     "description": "These ripped denim jeans combine durability and style. With a modern fit and high-quality denim structure, they are an essential piece for any casual outfit.",
-    "short_description": "Stylish and sturdy ripped denim jeans made from high-grade denim."
+    "short_description": "Stylish and sturdy ripped denim jeans made from high-grade denim.",
+    "brand": "Versace"
   },
   {
     "id": 11,
@@ -233,14 +246,15 @@
     ],
     "dressStyle": "Casual",
     "description": "Elevate your wardrobe with this graphic print summer t-shirt. Crafted from premium, breathable fabric, it offers a soft feel and a perfect fit for a casual look.",
-    "short_description": "Lightweight and comfortable graphic print summer t-shirt for a relaxed fit."
+    "short_description": "Lightweight and comfortable graphic print summer t-shirt for a relaxed fit.",
+    "brand": "Gucci"
   },
   {
     "id": 12,
     "title": "Linen Drawstring Shorts",
     "price": 48,
     "rating": 4.2,
-    "image": "https://images.unsplash.com/photo-1582552938357-32b906df43c3?w=500&auto=format&fit=crop&q=80",
+    "image": "https://images.unsplash.com/photo-1591195853828-11db59a44f6b?w=500&auto=format&fit=crop&q=80",
     "category": "Shorts",
     "colors": [
       "#F5F5F5",
@@ -255,7 +269,8 @@
     ],
     "dressStyle": "Casual",
     "description": "Stay cool and stylish with these linen drawstring shorts. Designed with comfort in mind, these shorts are perfect for active days, casual hangouts, or workouts.",
-    "short_description": "Breathable and easy-wear linen drawstring shorts designed for daily comfort."
+    "short_description": "Breathable and easy-wear linen drawstring shorts designed for daily comfort.",
+    "brand": "Prada"
   },
   {
     "id": 13,
@@ -277,7 +292,9 @@
     ],
     "dressStyle": "Casual",
     "description": "A smart addition to your collection, this smart casual plaid shirt features high-quality tailoring, a comfortable collar, and premium fabric suitable for casual occasions.",
-    "short_description": "Tailored and classy smart casual plaid shirt that elevates your style."
+    "short_description": "Tailored and classy smart casual plaid shirt that elevates your style.",
+    "brand": "Calvin Klein",
+    "originalPrice": 85
   },
   {
     "id": 14,
@@ -299,7 +316,8 @@
     ],
     "dressStyle": "Casual",
     "description": "Keep cozy and trendy with this colorblock pullover hoodie. Built with warm fleece lining, a comfortable hood, and ribbed cuffs, it is perfect for casual everyday wear.",
-    "short_description": "Cozy and warm colorblock pullover hoodie with a premium finish."
+    "short_description": "Cozy and warm colorblock pullover hoodie with a premium finish.",
+    "brand": "Versace"
   },
   {
     "id": 15,
@@ -320,7 +338,8 @@
     ],
     "dressStyle": "Formal",
     "description": "These skinny fit black jeans combine durability and style. With a modern fit and high-quality denim structure, they are an essential piece for any formal outfit.",
-    "short_description": "Stylish and sturdy skinny fit black jeans made from high-grade denim."
+    "short_description": "Stylish and sturdy skinny fit black jeans made from high-grade denim.",
+    "brand": "Zara"
   },
   {
     "id": 16,
@@ -341,7 +360,8 @@
     ],
     "dressStyle": "Gym",
     "description": "Stay cool and stylish with these running track shorts. Designed with comfort in mind, these shorts are perfect for active days, gym hangouts, or workouts.",
-    "short_description": "Breathable and easy-wear running track shorts designed for daily comfort."
+    "short_description": "Breathable and easy-wear running track shorts designed for daily comfort.",
+    "brand": "Prada"
   },
   {
     "id": 17,
@@ -363,7 +383,9 @@
     ],
     "dressStyle": "Casual",
     "description": "Elevate your wardrobe with this v-neck solid t-shirt. Crafted from premium, breathable fabric, it offers a soft feel and a perfect fit for a casual look.",
-    "short_description": "Lightweight and comfortable v-neck solid t-shirt for a relaxed fit."
+    "short_description": "Lightweight and comfortable v-neck solid t-shirt for a relaxed fit.",
+    "brand": "Calvin Klein",
+    "originalPrice": 40
   },
   {
     "id": 18,
@@ -383,7 +405,8 @@
     ],
     "dressStyle": "Formal",
     "description": "A smart addition to your collection, this structured dress shirt features high-quality tailoring, a comfortable collar, and premium fabric suitable for formal occasions.",
-    "short_description": "Tailored and classy structured dress shirt that elevates your style."
+    "short_description": "Tailored and classy structured dress shirt that elevates your style.",
+    "brand": "Versace"
   },
   {
     "id": 19,
@@ -406,7 +429,8 @@
     ],
     "dressStyle": "Casual",
     "description": "Keep cozy and trendy with this overrun oversized hoodie. Built with warm fleece lining, a comfortable hood, and ribbed cuffs, it is perfect for casual everyday wear.",
-    "short_description": "Cozy and warm overrun oversized hoodie with a premium finish."
+    "short_description": "Cozy and warm overrun oversized hoodie with a premium finish.",
+    "brand": "Zara"
   },
   {
     "id": 20,
@@ -426,7 +450,8 @@
     ],
     "dressStyle": "Formal",
     "description": "These straight fit beige chinos combine durability and style. With a modern fit and high-quality denim structure, they are an essential piece for any formal outfit.",
-    "short_description": "Stylish and sturdy straight fit beige chinos made from high-grade denim."
+    "short_description": "Stylish and sturdy straight fit beige chinos made from high-grade denim.",
+    "brand": "Gucci"
   },
   {
     "id": 21,
@@ -447,7 +472,9 @@
     ],
     "dressStyle": "Casual",
     "description": "Elevate your wardrobe with this tie-dye urban t-shirt. Crafted from premium, breathable fabric, it offers a soft feel and a perfect fit for a casual look.",
-    "short_description": "Lightweight and comfortable tie-dye urban t-shirt for a relaxed fit."
+    "short_description": "Lightweight and comfortable tie-dye urban t-shirt for a relaxed fit.",
+    "brand": "Calvin Klein",
+    "originalPrice": 53
   },
   {
     "id": 22,
@@ -469,7 +496,8 @@
     ],
     "dressStyle": "Casual",
     "description": "Stay cool and stylish with these cargo utility shorts. Designed with comfort in mind, these shorts are perfect for active days, casual hangouts, or workouts.",
-    "short_description": "Breathable and easy-wear cargo utility shorts designed for daily comfort."
+    "short_description": "Breathable and easy-wear cargo utility shorts designed for daily comfort.",
+    "brand": "Versace"
   },
   {
     "id": 23,
@@ -491,7 +519,8 @@
     ],
     "dressStyle": "Casual",
     "description": "A smart addition to your collection, this mandarin collar shirt features high-quality tailoring, a comfortable collar, and premium fabric suitable for casual occasions.",
-    "short_description": "Tailored and classy mandarin collar shirt that elevates your style."
+    "short_description": "Tailored and classy mandarin collar shirt that elevates your style.",
+    "brand": "Zara"
   },
   {
     "id": 24,
@@ -513,7 +542,8 @@
     ],
     "dressStyle": "Gym",
     "description": "Keep cozy and trendy with this zip-up athletic jacket hoodie. Built with warm fleece lining, a comfortable hood, and ribbed cuffs, it is perfect for gym everyday wear.",
-    "short_description": "Cozy and warm zip-up athletic jacket hoodie with a premium finish."
+    "short_description": "Cozy and warm zip-up athletic jacket hoodie with a premium finish.",
+    "brand": "Gucci"
   },
   {
     "id": 25,
@@ -534,7 +564,9 @@
     ],
     "dressStyle": "Casual",
     "description": "These vintage washed jeans combine durability and style. With a modern fit and high-quality denim structure, they are an essential piece for any casual outfit.",
-    "short_description": "Stylish and sturdy vintage washed jeans made from high-grade denim."
+    "short_description": "Stylish and sturdy vintage washed jeans made from high-grade denim.",
+    "brand": "Prada",
+    "originalPrice": 150
   },
   {
     "id": 26,
@@ -555,7 +587,8 @@
     ],
     "dressStyle": "Gym",
     "description": "Elevate your wardrobe with this gym beast cut-off tee. Crafted from premium, breathable fabric, it offers a soft feel and a perfect fit for a gym look.",
-    "short_description": "Lightweight and comfortable gym beast cut-off tee for a relaxed fit."
+    "short_description": "Lightweight and comfortable gym beast cut-off tee for a relaxed fit.",
+    "brand": "Versace"
   },
   {
     "id": 27,
@@ -576,7 +609,8 @@
     ],
     "dressStyle": "Casual",
     "description": "A smart addition to your collection, this linen beach shirt white features high-quality tailoring, a comfortable collar, and premium fabric suitable for casual occasions.",
-    "short_description": "Tailored and classy linen beach shirt white that elevates your style."
+    "short_description": "Tailored and classy linen beach shirt white that elevates your style.",
+    "brand": "Zara"
   },
   {
     "id": 28,
@@ -597,7 +631,8 @@
     ],
     "dressStyle": "Casual",
     "description": "Keep cozy and trendy with this cropped fleece hoodie. Built with warm fleece lining, a comfortable hood, and ribbed cuffs, it is perfect for casual everyday wear.",
-    "short_description": "Cozy and warm cropped fleece hoodie with a premium finish."
+    "short_description": "Cozy and warm cropped fleece hoodie with a premium finish.",
+    "brand": "Gucci"
   },
   {
     "id": 29,
@@ -617,7 +652,9 @@
     ],
     "dressStyle": "Casual",
     "description": "Stay cool and stylish with these distressed denim shorts. Designed with comfort in mind, these shorts are perfect for active days, casual hangouts, or workouts.",
-    "short_description": "Breathable and easy-wear distressed denim shorts designed for daily comfort."
+    "short_description": "Breathable and easy-wear distressed denim shorts designed for daily comfort.",
+    "brand": "Prada",
+    "originalPrice": 65
   },
   {
     "id": 30,
@@ -638,7 +675,8 @@
     ],
     "dressStyle": "Casual",
     "description": "These regular fit grey jeans combine durability and style. With a modern fit and high-quality denim structure, they are an essential piece for any casual outfit.",
-    "short_description": "Stylish and sturdy regular fit grey jeans made from high-grade denim."
+    "short_description": "Stylish and sturdy regular fit grey jeans made from high-grade denim.",
+    "brand": "Calvin Klein"
   },
   {
     "id": 31,
@@ -660,7 +698,8 @@
     ],
     "dressStyle": "Gym",
     "description": "Elevate your wardrobe with this activewear dry-fit t-shirt. Crafted from premium, breathable fabric, it offers a soft feel and a perfect fit for a gym look.",
-    "short_description": "Lightweight and comfortable activewear dry-fit t-shirt for a relaxed fit."
+    "short_description": "Lightweight and comfortable activewear dry-fit t-shirt for a relaxed fit.",
+    "brand": "Zara"
   },
   {
     "id": 32,
@@ -681,7 +720,8 @@
     ],
     "dressStyle": "Gym",
     "description": "Stay cool and stylish with these board shorts for swimming. Designed with comfort in mind, these shorts are perfect for active days, gym hangouts, or workouts.",
-    "short_description": "Breathable and easy-wear board shorts for swimming designed for daily comfort."
+    "short_description": "Breathable and easy-wear board shorts for swimming designed for daily comfort.",
+    "brand": "Gucci"
   },
   {
     "id": 33,
@@ -701,7 +741,9 @@
     ],
     "dressStyle": "Formal",
     "description": "A smart addition to your collection, this formal business striped shirt features high-quality tailoring, a comfortable collar, and premium fabric suitable for formal occasions.",
-    "short_description": "Tailored and classy formal business striped shirt that elevates your style."
+    "short_description": "Tailored and classy formal business striped shirt that elevates your style.",
+    "brand": "Prada",
+    "originalPrice": 119
   },
   {
     "id": 34,
@@ -723,7 +765,8 @@
     ],
     "dressStyle": "Casual",
     "description": "Keep cozy and trendy with this heavy cotton pocket hoodie. Built with warm fleece lining, a comfortable hood, and ribbed cuffs, it is perfect for casual everyday wear.",
-    "short_description": "Cozy and warm heavy cotton pocket hoodie with a premium finish."
+    "short_description": "Cozy and warm heavy cotton pocket hoodie with a premium finish.",
+    "brand": "Calvin Klein"
   },
   {
     "id": 35,
@@ -744,7 +787,8 @@
     ],
     "dressStyle": "Casual",
     "description": "These relaxed fit cargo jeans combine durability and style. With a modern fit and high-quality denim structure, they are an essential piece for any casual outfit.",
-    "short_description": "Stylish and sturdy relaxed fit cargo jeans made from high-grade denim."
+    "short_description": "Stylish and sturdy relaxed fit cargo jeans made from high-grade denim.",
+    "brand": "Versace"
   },
   {
     "id": 36,
@@ -765,7 +809,8 @@
     ],
     "dressStyle": "Casual",
     "description": "Stay cool and stylish with these cotton blend sweatshorts. Designed with comfort in mind, these shorts are perfect for active days, casual hangouts, or workouts.",
-    "short_description": "Breathable and easy-wear cotton blend sweatshorts designed for daily comfort."
+    "short_description": "Breathable and easy-wear cotton blend sweatshorts designed for daily comfort.",
+    "brand": "Gucci"
   },
   {
     "id": 37,
@@ -787,7 +832,9 @@
     ],
     "dressStyle": "Party",
     "description": "Elevate your wardrobe with this streetwear grafitti t-shirt. Crafted from premium, breathable fabric, it offers a soft feel and a perfect fit for a party look.",
-    "short_description": "Lightweight and comfortable streetwear grafitti t-shirt for a relaxed fit."
+    "short_description": "Lightweight and comfortable streetwear grafitti t-shirt for a relaxed fit.",
+    "brand": "Prada",
+    "originalPrice": 56
   },
   {
     "id": 38,
@@ -808,7 +855,8 @@
     ],
     "dressStyle": "Casual",
     "description": "A smart addition to your collection, this casual chambray shirt features high-quality tailoring, a comfortable collar, and premium fabric suitable for casual occasions.",
-    "short_description": "Tailored and classy casual chambray shirt that elevates your style."
+    "short_description": "Tailored and classy casual chambray shirt that elevates your style.",
+    "brand": "Calvin Klein"
   },
   {
     "id": 39,
@@ -829,7 +877,8 @@
     ],
     "dressStyle": "Casual",
     "description": "Keep cozy and trendy with this premium sherpa lined hoodie. Built with warm fleece lining, a comfortable hood, and ribbed cuffs, it is perfect for casual everyday wear.",
-    "short_description": "Cozy and warm premium sherpa lined hoodie with a premium finish."
+    "short_description": "Cozy and warm premium sherpa lined hoodie with a premium finish.",
+    "brand": "Versace"
   },
   {
     "id": 40,
@@ -850,7 +899,8 @@
     ],
     "dressStyle": "Casual",
     "description": "These tapered light blue jeans combine durability and style. With a modern fit and high-quality denim structure, they are an essential piece for any casual outfit.",
-    "short_description": "Stylish and sturdy tapered light blue jeans made from high-grade denim."
+    "short_description": "Stylish and sturdy tapered light blue jeans made from high-grade denim.",
+    "brand": "Zara"
   },
   {
     "id": 41,
@@ -872,7 +922,9 @@
     ],
     "dressStyle": "Casual",
     "description": "Elevate your wardrobe with this basic crewneck t-shirt pack. Crafted from premium, breathable fabric, it offers a soft feel and a perfect fit for a casual look.",
-    "short_description": "Lightweight and comfortable basic crewneck t-shirt pack for a relaxed fit."
+    "short_description": "Lightweight and comfortable basic crewneck t-shirt pack for a relaxed fit.",
+    "brand": "Prada",
+    "originalPrice": 69
   },
   {
     "id": 42,
@@ -893,7 +945,8 @@
     ],
     "dressStyle": "Formal",
     "description": "Stay cool and stylish with these tailored chino shorts. Designed with comfort in mind, these shorts are perfect for active days, formal hangouts, or workouts.",
-    "short_description": "Breathable and easy-wear tailored chino shorts designed for daily comfort."
+    "short_description": "Breathable and easy-wear tailored chino shorts designed for daily comfort.",
+    "brand": "Calvin Klein"
   },
   {
     "id": 43,
@@ -915,7 +968,8 @@
     ],
     "dressStyle": "Party",
     "description": "A smart addition to your collection, this retro floral party shirt features high-quality tailoring, a comfortable collar, and premium fabric suitable for party occasions.",
-    "short_description": "Tailored and classy retro floral party shirt that elevates your style."
+    "short_description": "Tailored and classy retro floral party shirt that elevates your style.",
+    "brand": "Versace"
   },
   {
     "id": 44,
@@ -937,14 +991,15 @@
     ],
     "dressStyle": "Gym",
     "description": "Keep cozy and trendy with this ultra soft gym hoodie. Built with warm fleece lining, a comfortable hood, and ribbed cuffs, it is perfect for gym everyday wear.",
-    "short_description": "Cozy and warm ultra soft gym hoodie with a premium finish."
+    "short_description": "Cozy and warm ultra soft gym hoodie with a premium finish.",
+    "brand": "Zara"
   },
   {
     "id": 45,
     "title": "White Straight Leg Denim",
     "price": 110,
     "rating": 4.6,
-    "image": "https://images.unsplash.com/photo-1582552938357-32b906df43c3?w=500&auto=format&fit=crop&q=80",
+    "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=500&auto=format&fit=crop&q=80",
     "category": "Jeans",
     "colors": [
       "#F5F5F5",
@@ -958,7 +1013,9 @@
     ],
     "dressStyle": "Party",
     "description": "These white straight leg denim combine durability and style. With a modern fit and high-quality denim structure, they are an essential piece for any party outfit.",
-    "short_description": "Stylish and sturdy white straight leg denim made from high-grade denim."
+    "short_description": "Stylish and sturdy white straight leg denim made from high-grade denim.",
+    "brand": "Gucci",
+    "originalPrice": 138
   },
   {
     "id": 46,
@@ -980,7 +1037,8 @@
     ],
     "dressStyle": "Casual",
     "description": "Elevate your wardrobe with this oversized heavyweight tee. Crafted from premium, breathable fabric, it offers a soft feel and a perfect fit for a casual look.",
-    "short_description": "Lightweight and comfortable oversized heavyweight tee for a relaxed fit."
+    "short_description": "Lightweight and comfortable oversized heavyweight tee for a relaxed fit.",
+    "brand": "Calvin Klein"
   },
   {
     "id": 47,
@@ -1002,7 +1060,8 @@
     ],
     "dressStyle": "Gym",
     "description": "These classic sweatpants joggers combine durability and style. With a modern fit and high-quality denim structure, they are an essential piece for any gym outfit.",
-    "short_description": "Stylish and sturdy classic sweatpants joggers made from high-grade denim."
+    "short_description": "Stylish and sturdy classic sweatpants joggers made from high-grade denim.",
+    "brand": "Versace"
   },
   {
     "id": 48,
@@ -1024,7 +1083,8 @@
     ],
     "dressStyle": "Casual",
     "description": "A smart addition to your collection, this flannel button up shirt features high-quality tailoring, a comfortable collar, and premium fabric suitable for casual occasions.",
-    "short_description": "Tailored and classy flannel button up shirt that elevates your style."
+    "short_description": "Tailored and classy flannel button up shirt that elevates your style.",
+    "brand": "Zara"
   },
   {
     "id": 49,
@@ -1045,7 +1105,9 @@
     ],
     "dressStyle": "Gym",
     "description": "Keep cozy and trendy with this zip up tech fleece hoodie. Built with warm fleece lining, a comfortable hood, and ribbed cuffs, it is perfect for gym everyday wear.",
-    "short_description": "Cozy and warm zip up tech fleece hoodie with a premium finish."
+    "short_description": "Cozy and warm zip up tech fleece hoodie with a premium finish.",
+    "brand": "Gucci",
+    "originalPrice": 156
   },
   {
     "id": 50,
@@ -1066,6 +1128,7 @@
     ],
     "dressStyle": "Casual",
     "description": "Stay cool and stylish with these classic khaki shorts. Designed with comfort in mind, these shorts are perfect for active days, casual hangouts, or workouts.",
-    "short_description": "Breathable and easy-wear classic khaki shorts designed for daily comfort."
+    "short_description": "Breathable and easy-wear classic khaki shorts designed for daily comfort.",
+    "brand": "Prada"
   }
 ]

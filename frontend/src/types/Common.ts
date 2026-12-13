@@ -15,26 +15,15 @@ export interface Props {
 }
 
 export interface colorProps {
-  selectColor: string,
-  handleColorChange: (e: React.ChangeEvent<HTMLInputElement>) => void,
-  items: {
-    value: string,
-    name: string
-  }
+  color: string;
+  selected: boolean;
+  onClick: () => void;
 }
-
 export interface ButtonProps {
   className?: string;
   type: React.ButtonHTMLAttributes<HTMLButtonElement>["type"];
   title: string | number | React.ReactNode;
   onClick?: (e: React.MouseEvent<HTMLButtonElement>) => void | string;
-}
-
-export interface CustomDropdownProps {
-  options?: string[];
-  className?: string;
-  name?: string;
-  onchange?: (e: React.ChangeEvent<HTMLSelectElement>) => void;
 }
 
 export interface InputProps {
@@ -48,23 +37,10 @@ export interface InputProps {
   onChange?: (e: React.ChangeEvent<HTMLInputElement>) => void;
 }
 
-export interface CustomRadioProps {
-  name: string,
-  value: string,
-  label?: boolean,
-  labelText?: string,
-  checked?: boolean,
-  onChange: (e: React.ChangeEvent<HTMLInputElement>) => void,
-  className?: string
-}
-
 export interface Size {
-  selectSize: string,
-  handleSizeChange: (title: string) => void,
-  items: {
-    value: string,
-    title: string,
-  }
+  size: string;
+  selected: boolean;
+  onClick: () => void;
 }
 
 export interface StarRatingProps {

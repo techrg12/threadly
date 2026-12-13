@@ -4,47 +4,41 @@ export interface Product {
   title: string;
   rating: number;
   price: number;
-  category?: string;
-  description?: string;
-  short_description?: string;
+  originalPrice?: number;
+  brand: string;
+  category: string;
+  dressStyle: string;
+  colors: string[];
+  sizes: string[];
+  description: string;
+  short_description: string;
 }
 
 export interface ProductCardProps {
-  items: Product
-}
-
-export interface ProductSearch {
-  title: string,
-  id: number
+  items: Product;
 }
 
 export interface CartProduct {
-    id: number,
-    title: string,
-    price: number,
-    image: string,
-    count: number,
-    color: string,
-    size: string,
+  id: number;
+  title: string;
+  price: number;
+  image: string;
+  count: number;
+  color: string;
+  size: string;
 }
 
-export interface CartState {
-    cart: number,
-    addToCart: (count?: number) => void;
-    cartProduct: (data: CartProduct) => void;
-    cartItem: CartProduct[];
-    removeCartProduct: (id: number) => void;
-    updateCartProductCount: (id: number, count: number) => void;
+export interface CartItem extends CartProduct {
+  key: string; // id + color + size, so each variant is its own line
 }
 
-export interface CartDataItems {
-  id: number,
-  title: string,
-  price: number,
-  image: string,
-  count: number,
-  color: string,
-  size: string
+export interface Order {
+  id: string;
+  placedAt: string;
+  items: CartItem[];
+  total: number;
+  name: string;
+  address: string;
 }
 
 export interface BrandInfo {

@@ -7,5 +7,6 @@ export interface CreateAccountFormValues {
   last_name: string,
   email: string,
   password: string,
-  confirm_password: string
+  confirm_password: string,
+  accept_terms: boolean
 }

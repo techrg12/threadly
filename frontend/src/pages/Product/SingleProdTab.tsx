@@ -1,68 +1,69 @@
-import CustomButton from "../../common/CustomButton";
 import { useState } from "react";
+import StarRating from "../../common/StarRatings";
+import type { Product } from "../../types/Products";
 
-const SingleProdTab = () => {
-  const [activeTab, setActiveTab] = useState<string>("details");
+const TABS = [
+  { id: "details", label: "Product Details" },
+  { id: "reviews", label: "Rating & Reviews" },
+  { id: "faqs", label: "FAQs" },
+];
 
-  const handleTabChange = (tab: string) => {
-    setActiveTab(tab);
-  };
+const REVIEWS = [
+  { name: "Sample reviewer A", rating: 5, text: "Fits well and the fabric feels great." },
+  { name: "Sample reviewer B", rating: 4, text: "Good quality. I would order one size up for a relaxed fit." },
+];
+
+const FAQS = [
+  { q: "How do I pick a size?", a: "Choose your usual size. Go one size up if you prefer a loose fit." },
+  { q: "Is this a real store?", a: "No. This is a portfolio demo, so nothing is shipped or charged." },
+];
+
+const SingleProdTab = ({ product }: { product: Product }) => {
+  const [activeTab, setActiveTab] = useState("details");
 
   return (
-    <>
-      <div className="w-full mb-[78px]">
-        <div className="grid grid-cols-3 w-full text-center border-b-[1px] border-[#000]/10 mb-8">
-          <CustomButton
+    <div className="mb-16 w-full">
+      <div className="mb-8 grid grid-cols-3 border-b border-black/10 text-center">
+        {TABS.map((tab) => (
+          <button
+            key={tab.id}
             type="button"
-            title="Product Details"
-            className={`${activeTab === "details" ? "border-b-[2px]" : ""} pb-6 bg-none text-[20px] text-[#000000]/60 leading-[22px] w-full`}
-            onClick={() => {
-              handleTabChange("details");
-            }}
-          />
-          <CustomButton
-            type="button"
-            title="Rating & Reviews"
-            className={`${activeTab === "reviews" ? "border-b-[2px]" : ""} pb-6 bg-none text-[20px] text-[#000000]/60 leading-[22px] w-full`}
-            onClick={() => {
-              handleTabChange("reviews");
-            }}
-          />
-          <CustomButton
-            type="button"
-            title="FAQs"
-            className={`${activeTab === "faqs" ? "border-b-[2px]" : ""} pb-6 bg-none text-[20px] text-[#000000]/60 leading-[22px] w-full`}
-            onClick={() => {
-              handleTabChange("faqs");
-            }}
-          />
-        </div>
-        <div className="w-full grid">
-          {activeTab === "details" && (
-            <div className="text-4 text-[#000]/60">
-              <p>
-                Lorem ipsum (/ˌlɔː.rəm ˈɪp.səm/ LOR-əm IP-səm) is a dummy or
-                placeholder text commonly used in graphic design, publishing, and
-                web development. It is typically a corrupted version of De finibus
-                bonorum et malorum, a 1st-century BC text by the Roman statesman
-                and philosopher Cicero, with words altered, added, and removed to
-                make it nonsensical and improper Latin.[not in body] The first two
-                words are the truncation of dolorem ipsum ("pain itself"). Lorem
-                ipsum's purpose is to permit a page layout to be designed,
-                independently of the copy that will subsequently populate it, or
-                to demonstrate various fonts of a typeface without meaningful text
-                that could be distracting.
-              </p>
-            </div>
-          )}
-          {activeTab === "reviews" &&
-            <div className="w-full">
-              <p>No data found</p>
-            </div>}
-          {activeTab === "faqs" && <div className=""></div>}
-        </div>
+            onClick={() => setActiveTab(tab.id)}
+            className={`cursor-pointer pb-4 text-sm md:text-[20px] ${activeTab === tab.id ? "border-b-2 border-black text-black" : "text-black/60"}`}
+          >
+            {tab.label}
+          </button>
+        ))}
       </div>
-    </>
+
+      {activeTab === "details" && (
+        <div className="text-black/60">
+          <p>{product.description}</p>
+          <p className="mt-4">Brand: {product.brand} · Category: {product.category} · Style: {product.dressStyle}</p>
+        </div>
+      )}
+      {activeTab === "reviews" && (
+        <div className="grid gap-4 md:grid-cols-2">
+          {REVIEWS.map((review) => (
+            <div key={review.name} className="rounded-[20px] border border-black/10 p-5">
+              <StarRating rating={review.rating} />
+              <p className="mt-3 font-bold text-black">{review.name}</p>
+              <p className="mt-1 text-black/60">{review.text}</p>
+            </div>
+          ))}
+        </div>
+      )}
+      {activeTab === "faqs" && (
+        <div className="flex flex-col gap-3">
+          {FAQS.map((faq) => (
+            <details key={faq.q} className="rounded-[14px] border border-black/10 p-4">
+              <summary className="cursor-pointer font-semibold text-black">{faq.q}</summary>
+              <p className="mt-2 text-black/60">{faq.a}</p>
+            </details>
+          ))}
+        </div>
+      )}
+    </div>
   );
 };
 

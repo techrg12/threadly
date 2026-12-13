@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+import Breadcrumbs from "../../common/Breadcrumbs";
 import Container from "../../common/Container";
 import type { BrandInfo } from "../../types/Products";
 
@@ -37,12 +39,7 @@ const BRANDS_DATA: BrandInfo[] = [
 const Brands = () => {
   return (
     <Container className="py-10">
-      {/* Breadcrumbs */}
-      <nav className="flex text-sm text-neutral-500 gap-2 mb-4 font-medium">
-        <a href="/" className="hover:text-black transition-colors">Home</a>
-        <span>/</span>
-        <span className="text-black font-semibold">Brands</span>
-      </nav>
+      <Breadcrumbs current="Brands" />
 
       {/* Brand List View (Presentational) */}
       <div>
@@ -78,12 +75,12 @@ const Brands = () => {
               <div className="p-6">
                 <p className="text-neutral-800 font-semibold text-sm mb-2">{brand.tagline}</p>
                 <p className="text-neutral-500 text-xs leading-relaxed line-clamp-2">{brand.description}</p>
-                <button className="mt-4 flex items-center gap-1.5 text-xs font-bold text-black uppercase hover:underline">
+                <Link to={`/shop?brand=${encodeURIComponent(brand.name)}`} className="mt-4 flex items-center gap-1.5 text-xs font-bold text-black uppercase hover:underline">
                   Shop Collection
                   <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M9 5l7 7-7 7" />
                   </svg>
-                </button>
+                </Link>
               </div>
             </div>
           ))}

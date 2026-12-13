@@ -1,8 +1,7 @@
-// Logo: a "T" drawn like a thread, next to the store name
+// Logo: lowercase wordmark with a red dot
 const Logo = () => (
-  <span className="flex shrink-0 items-center gap-2">
-    <img src="/favicon.svg" alt="" className="h-7 w-7 md:h-9 md:w-9" />
-    <span className="text-[20px] font-extrabold tracking-tight md:text-[30px]">Threadly</span>
+  <span className="shrink-0 text-[21px] font-extrabold tracking-tight md:text-[28px]">
+    threadly<span className="text-accent">.</span>
   </span>
 );
 

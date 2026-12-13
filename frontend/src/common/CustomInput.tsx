@@ -5,7 +5,7 @@ const CustomInput = (props: InputProps) => {
   return (
     <div className="inputfield relative">
       {hasPreIcon && (
-        <span className="pre-icon absolute top-3.5 left-3 text-(--text) pointer-events-none">
+        <span className="pre-icon absolute top-1/2 -translate-y-1/2 left-3 text-(--text) pointer-events-none">
           <svg
             xmlns="http://www.w3.org/2000/svg"
             fill="none"

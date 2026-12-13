@@ -1,8 +1,14 @@
+import useToastStore from "../../stores/ToastStore";
+
 const SocialLogin = () => {
+    const showToast = useToastStore((state) => state.show)
+    const notAvailable = () => showToast("Social login is not available in this demo")
+
     return (
         <div className="grid grid-cols-2 gap-4 mb-6">
             <button
                 type="button"
+                onClick={notAvailable}
                 className="flex items-center justify-center gap-2.5 px-4 py-3.5 border border-neutral-200 rounded-full hover:bg-neutral-50 active:scale-[0.98] transition-all cursor-pointer font-medium text-sm text-neutral-800"
             >
                 <svg className="w-5 h-5" viewBox="0 0 24 24">
@@ -15,6 +21,7 @@ const SocialLogin = () => {
             </button>
             <button
                 type="button"
+                onClick={notAvailable}
                 className="flex items-center justify-center gap-2.5 px-4 py-3.5 border border-neutral-200 rounded-full hover:bg-neutral-50 active:scale-[0.98] transition-all cursor-pointer font-medium text-sm text-neutral-800"
             >
                 <svg className="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">

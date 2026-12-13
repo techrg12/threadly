@@ -1,19 +1,22 @@
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import { useForm } from "react-hook-form";
 import type { CreateAccountFormValues } from "../../types/Form";
 import CustomButton from "../../common/CustomButton";
 import AuthBanner from "./AuthBanner";
 import SocialLogin from "./SocialLogin";
+import useAuthStore from "../../stores/AuthStore";
 import ControlledInput from "../../common/ControlledInput";
 import { createAccountSchema } from "../../schemas/AuthSchema";
 import { zodResolver } from "@hookform/resolvers/zod";
 
 const CreateAccount = () => {
+  const navigate = useNavigate();
+  const login = useAuthStore((state) => state.login);
   const {
+    register,
     handleSubmit,
     formState: { errors },
     control,
-    reset,
   } = useForm<CreateAccountFormValues>({
     mode: "onChange",
     shouldFocusError: true,
@@ -22,13 +25,14 @@ const CreateAccount = () => {
       last_name: "",
       email: "",
       password: "",
-      confirm_password: ""
+      confirm_password: "",
+      accept_terms: false
     },
     resolver: zodResolver(createAccountSchema),
   })
   const onSubmit = (data: CreateAccountFormValues) => {
-    console.log(data);
-    reset();
+    login({ name: `${data.first_name} ${data.last_name}`, email: data.email });
+    navigate("/account");
   };
 
   return (
@@ -125,6 +129,7 @@ const CreateAccount = () => {
                 <label className="flex items-start gap-3 cursor-pointer group">
                   <input
                     type="checkbox"
+                    {...register("accept_terms")}
                     className="w-4 h-4 mt-0.5 rounded border-neutral-300 text-black focus:ring-black accent-black cursor-pointer"
                   />
                   <span className="text-sm font-medium text-neutral-600 group-hover:text-black transition-colors select-none leading-tight">
@@ -138,6 +143,7 @@ const CreateAccount = () => {
                     </Link>
                   </span>
                 </label>
+                {errors.accept_terms && <p className="mt-1 text-sm text-red-500">{errors.accept_terms.message}</p>}
               </div>
 
               {/* Submit Button */}

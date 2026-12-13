@@ -5,6 +5,7 @@ import Mastercard from "../assets/images/Mastercard.svg";
 import Paypal from "../assets/images/Paypal.svg";
 import Pay from "../assets/images/Pay.svg";
 import gpay from "../assets/images/gpay.svg";
+import Logo from "../common/Logo";
 import CustomButton from "../common/CustomButton";
 import { useState } from "react";
 import useToastStore from "../stores/ToastStore";
@@ -72,13 +73,11 @@ const Footer = () => {
           </form>
         </div>
       </Container>
-      <footer className="footer w-full mt-[50px] pb-[80px] bg-[#F0F0F0]">
+      <footer className="footer w-full mt-[50px] pb-[80px] bg-surface">
         <Container>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 md:gap-[80px] gap-10 py-[50px]">
             <div className="w-full md:max-w-[248px]">
-              <span className="font-bold text-black text-[28.85px] md:text-[33.45px]">
-                Threadly
-              </span>
+              <Logo />
               <p className="text-[14px] mt-[25px] mb-[35px]">
                 We have clothes that suits your style and which you’re proud to
                 wear. From women to men.

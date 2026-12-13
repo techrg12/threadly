@@ -1,7 +1,7 @@
 import { useState } from "react";
 import Container from "../../common/Container";
 
-const inputStyle = "w-full rounded-[20px] bg-[#F0F0F0] px-5 py-3.5 text-sm text-black";
+const inputStyle = "w-full rounded-[20px] bg-surface px-5 py-3.5 text-sm text-black";
 
 const ContactUs = () => {
   const [sent, setSent] = useState(false);

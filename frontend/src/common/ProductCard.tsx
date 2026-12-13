@@ -8,7 +8,7 @@ const ProductCard = ({ items }: ProductCardProps) => {
 
   return (
     <Link to={`/product/${id}`} className="group block w-full">
-      <div className="overflow-hidden rounded-[20px] bg-[#F0F0F0]">
+      <div className="overflow-hidden rounded-[20px] bg-surface">
         <img
           src={image}
           alt={title}

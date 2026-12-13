@@ -91,7 +91,7 @@ const Shop = () => {
                   key={number}
                   type="button"
                   onClick={() => changePage(number)}
-                  className={`h-10 w-10 cursor-pointer rounded-lg text-sm ${number === page ? "bg-black text-white" : "bg-[#F0F0F0] text-black"}`}
+                  className={`h-10 w-10 cursor-pointer rounded-lg text-sm ${number === page ? "bg-black text-white" : "bg-surface text-black"}`}
                 >
                   {number}
                 </button>

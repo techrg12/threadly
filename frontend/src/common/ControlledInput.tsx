@@ -34,7 +34,7 @@ const ControlledInput = <T extends FieldValues>({
 						value={field.value as string}
 						type={type}
 						placeholder={placeholder}
-						className="w-full px-5 py-3.5 bg-[#F0F0F0] border-0 rounded-full text-black placeholder-neutral-400 focus:outline-none focus:ring-1 focus:ring-black transition-all duration-200 text-sm"
+						className="w-full px-5 py-3.5 bg-surface border-0 rounded-full text-black placeholder-neutral-400 focus:outline-none focus:ring-1 focus:ring-black transition-all duration-200 text-sm"
 						error={errors[name]?.message as string}
 					/>
 				)}

@@ -16,7 +16,7 @@ const Banner = () => {
       <Container>
         <div className="max-w-[596px]">
           <h1 className="text-[36px] leading-[34px] lg:leading-[64px]  lg:text-[64px] font-bold">
-            FIND CLOTHES THAT MATCHES YOUR STYLE
+            FIND CLOTHES THAT MATCH <span className="text-accent">YOUR STYLE</span>
           </h1>
           <p className="text-[14px] leading-[20px] lg:leading-[22px] lg:text-[16px] mt-8">
             Browse through our diverse range of meticulously crafted garments,

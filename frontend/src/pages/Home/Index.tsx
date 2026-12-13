@@ -90,7 +90,7 @@ const Home = () => {
       {/* BROWSE BY DRESS STYLE */}
       <div className="pt-18 pb-16 ">
         <Container>
-          <div className="px-6 md:px-16 flex justify-center pt-[40px] md:pt-[80px] pb-[76px] flex-col bg-[#F0F0F0] rounded-[40px]">
+          <div className="px-6 md:px-16 flex justify-center pt-[40px] md:pt-[80px] pb-[76px] flex-col bg-surface rounded-[40px]">
             <h2 className="text-[32px] md:text-[48px] font-bold text-black mb-[64px] text-center leading-[36px]">BROWSE BY DRESS STYLE</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
               <div className="relative bg-no-repeat bg-cover min-h-[289px] w-full lg:col-span-1 cursor-pointer hover:scale-[1.02] transition-transform duration-300" style={{ backgroundImage: `url(${category1})` }} onClick={() => { navigate('/shop?style=Casual') }}>

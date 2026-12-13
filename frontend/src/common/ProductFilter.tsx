@@ -54,7 +54,7 @@ const ProductFilter = ({ products }: { products: Product[] }) => {
           step={5}
           value={maxPrice}
           onChange={changePrice}
-          styles={{ track: { background: "black" }, handle: { background: "black", borderColor: "black" } }}
+          styles={{ track: { background: "var(--color-black)" }, handle: { background: "var(--color-black)", borderColor: "var(--color-black)" } }}
         />
       </div>
 

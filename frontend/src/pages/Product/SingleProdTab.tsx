@@ -29,7 +29,7 @@ const SingleProdTab = ({ product }: { product: Product }) => {
             key={tab.id}
             type="button"
             onClick={() => setActiveTab(tab.id)}
-            className={`cursor-pointer pb-4 text-sm md:text-[20px] ${activeTab === tab.id ? "border-b-2 border-black text-black" : "text-black/60"}`}
+            className={`cursor-pointer pb-4 text-sm md:text-[20px] ${activeTab === tab.id ? "border-b-2 border-accent text-black" : "text-black/60"}`}
           >
             {tab.label}
           </button>

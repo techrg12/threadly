@@ -58,7 +58,7 @@ const Login = () => {
                   placeholder="Enter your email"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
-                  className="w-full px-5 py-3.5 bg-[#F0F0F0] border-0 rounded-full text-black placeholder-neutral-400 focus:outline-none focus:ring-1 focus:ring-black transition-all duration-200 text-sm"
+                  className="w-full px-5 py-3.5 bg-surface border-0 rounded-full text-black placeholder-neutral-400 focus:outline-none focus:ring-1 focus:ring-black transition-all duration-200 text-sm"
                   required
                 />
               </div>
@@ -70,7 +70,7 @@ const Login = () => {
                 <input
                   type="password"
                   placeholder="Enter your password"
-                  className="w-full px-5 py-3.5 bg-[#F0F0F0] border-0 rounded-full text-black placeholder-neutral-400 focus:outline-none focus:ring-1 focus:ring-black transition-all duration-200 text-sm"
+                  className="w-full px-5 py-3.5 bg-surface border-0 rounded-full text-black placeholder-neutral-400 focus:outline-none focus:ring-1 focus:ring-black transition-all duration-200 text-sm"
                   required
                 />
               </div>

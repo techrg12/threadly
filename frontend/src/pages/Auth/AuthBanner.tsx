@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import Logo from "../../common/Logo";
 import authBanner from "../../assets/images/auth_banner.png";
 
 interface AuthProps {
@@ -17,7 +18,7 @@ const AuthBanner = ({ usePage }: AuthProps) => {
 
             {/* Logo Overlay */}
             <Link to="/" className="z-10 hover:opacity-90 transition-opacity">
-                <span className="text-3xl font-extrabold tracking-widest text-white">Threadly</span>
+                <span className="text-white"><Logo /></span>
             </Link>
 
             {/* Content Overlay */}

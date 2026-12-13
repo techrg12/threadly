@@ -1,3 +1,14 @@
 @import "tailwindcss";
 
-/* Force Rebuild */
+/* Threadly theme: change the colors here and the whole site updates */
+@theme {
+  --color-black: #1e1b4b; /* deep indigo: text and buttons */
+  --color-accent: #e8603c; /* coral: logo and highlights */
+  --color-surface: #f4f0ea; /* soft fill: inputs, chips, image boxes */
+  --color-cream: #fcfaf7; /* page background */
+}
+
+body {
+  background-color: var(--color-cream);
+  color: var(--color-black);
+}

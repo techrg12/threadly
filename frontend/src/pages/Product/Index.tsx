@@ -31,7 +31,7 @@ const Details = ({ product }: { product: Product }) => {
 
   return (
     <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
-      <div className="overflow-hidden rounded-[20px] bg-[#F0F0F0]">
+      <div className="overflow-hidden rounded-[20px] bg-surface">
         <img src={image} alt={title} className="aspect-square w-full object-cover" />
       </div>
       <div className="flex flex-col">
@@ -42,7 +42,7 @@ const Details = ({ product }: { product: Product }) => {
           {originalPrice && (
             <>
               <span className="text-black/30 line-through">{formatPrice(originalPrice)}</span>
-              <span className="rounded-full bg-[#FF3333]/10 px-3 py-1 text-sm text-[#FF3333]">
+              <span className="rounded-full bg-accent/10 px-3 py-1 text-sm text-accent">
                 -{Math.round((1 - price / originalPrice) * 100)}%
               </span>
             </>

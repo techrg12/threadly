@@ -1,4 +1,5 @@
 import { Link, useNavigate } from "react-router-dom";
+import Logo from "../common/Logo";
 import CustomInput from "../common/CustomInput";
 import Container from "../common/Container";
 import cart from "../assets/images/carticon.svg";
@@ -38,7 +39,7 @@ const Header = () => {
     <header className="sticky top-0 z-100 border-b border-(--border) bg-white">
       <div className="bg-black h-9.5 flex justify-center items-center">
         <p className="text-[12px] md:text-[14px] text-white ">
-          Use code THREAD20 for 20% off. <Link to="/shop" className="underline">Shop Now</Link>
+          Use code <b className="text-accent">THREAD20</b> for 20% off. <Link to="/shop" className="underline">Shop Now</Link>
         </p>
       </div>
       <Container className="flex items-center h-[76px] gap-3 lg:gap-[40px]">
@@ -47,9 +48,9 @@ const Header = () => {
         </button>
         <Link
           to="/"
-          className="text-xl font-semibold text-(--text-h) no-underline"
+          className="shrink-0"
         >
-          <span className="text-[20px] md:text-[32px] text-black font-bold">Threadly</span>
+          <Logo />
         </Link>
         {/* For desktop */}
         <nav className="hidden lg:flex">
@@ -64,7 +65,7 @@ const Header = () => {
 
         <form onSubmit={handleSearch} className="relative ml-auto w-full min-w-0">
           <CustomInput
-            className="h-12 w-full bg-[#F0F0F0] rounded-[62px] pl-12 pr-4"
+            className="h-12 w-full bg-surface rounded-[62px] pl-10 pr-2 md:pl-12 md:pr-4"
             name="search"
             type="text"
             placeholder="Search..."
@@ -76,7 +77,7 @@ const Header = () => {
             <ul className="absolute left-0 top-12 w-full rounded-[10px] border border-black/10 bg-white p-2 shadow-lg">
               {results.map((item) => (
                 <li key={item.id}>
-                  <Link to={`/product/${item.id}`} onClick={() => setSearch("")} className="block rounded p-2 hover:bg-[#F0F0F0]">
+                  <Link to={`/product/${item.id}`} onClick={() => setSearch("")} className="block rounded p-2 hover:bg-surface">
                     {item.title}
                   </Link>
                 </li>
@@ -88,14 +89,14 @@ const Header = () => {
         <div className="flex items-center gap-3 lg:gap-6">
           <Link to="/cart" className="w-6 h-6 relative flex gap-3 hover:opacity-85">
             <img className="w-full h-full " src={cart} alt="Cart" />
-            {cartItems.length > 0 && <span className="absolute w-5 h-5 font-bold flex items-center justify-center -top-2 right-2 bg-red-500 text-white rounded-full">{cartItems.length}</span>}
+            {cartItems.length > 0 && <span className="absolute w-5 h-5 font-bold flex items-center justify-center -top-2 right-2 bg-accent text-white rounded-full">{cartItems.length}</span>}
           </Link>
 
           <div className="group w-6 h-6 cursor-pointer relative">
             <img src={userIcon} alt="User" className="" />
             {/* Wrapper with padding creates an invisible 'bridge' so hover doesn't break */}
             <div className="hidden group-hover:block absolute right-0 top-full pt-2">
-              <ul className="flex flex-col gap-4 bg-white border-[1px] border-[#000000]/10 min-w-[130px] py-[20px] px-[15px] rounded-[10px]">
+              <ul className="flex flex-col gap-4 bg-white border-[1px] border-black/10 min-w-[130px] py-[20px] px-[15px] rounded-[10px]">
                 {user ? (
                   <>
                     <li><Link to="/account" className="hover:opacity-70">My Account</Link></li>

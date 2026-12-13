@@ -17,7 +17,7 @@ const AuthBanner = ({ usePage }: AuthProps) => {
 
             {/* Logo Overlay */}
             <Link to="/" className="z-10 hover:opacity-90 transition-opacity">
-                <span className="text-3xl font-extrabold tracking-widest text-white">SHOP.CO</span>
+                <span className="text-3xl font-extrabold tracking-widest text-white">Threadly</span>
             </Link>
 
             {/* Content Overlay */}
@@ -25,7 +25,7 @@ const AuthBanner = ({ usePage }: AuthProps) => {
                 <h2 className="text-3xl font-bold leading-tight mb-4">
                     {usePage === "login" ?
                         "Elevate Your Everyday Style"
-                        : "Join the SHOP.CO Community"}
+                        : "Join the Threadly Community"}
                 </h2>
                 <p className="text-neutral-300 text-sm max-w-md leading-relaxed">
                     {usePage === "login" ?

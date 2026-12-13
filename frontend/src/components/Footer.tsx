@@ -77,7 +77,7 @@ const Footer = () => {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 md:gap-[80px] gap-10 py-[50px]">
             <div className="w-full md:max-w-[248px]">
               <span className="font-bold text-black text-[28.85px] md:text-[33.45px]">
-                SHOP.CO
+                Threadly
               </span>
               <p className="text-[14px] mt-[25px] mb-[35px]">
                 We have clothes that suits your style and which you’re proud to
@@ -100,7 +100,7 @@ const Footer = () => {
           </div>
           <div className="border-t w-full mb-[25px] border-black/10 w-full"></div>
           <div className="flex justify-between flex-col md:flex-row gap-5">
-            <p>Shop.co © 2000-2026, All Rights Reserved</p>
+            <p>Threadly © 2000-2026, All Rights Reserved</p>
             <div className="flex gap-3 items-center">
               <div className="w-[46px] bg-white flex items-center justify-center h-[30.3px] rounded-[5.38]">
                 <img src={Visa} alt="" />

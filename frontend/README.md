@@ -1,11 +1,11 @@
-# SHOP.CO – E-commerce Storefront
+# Threadly – E-commerce Storefront
 
 A responsive clothing store front-end.
 
 ## Features
 - Product listing with filters, search, sorting and pagination
 - Product page with color, size and quantity selection
-- Cart with promo code (`SHOP20`), saved in the browser
+- Cart with promo code (`THREAD20`), saved in the browser
 - Checkout with form validation and order history
 - Sign up / sign in (demo)
 

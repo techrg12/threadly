@@ -1,6 +1,6 @@
 import type { CartItem } from "../types/Products";
 
-export const PROMO_CODE = "SHOP20";
+export const PROMO_CODE = "THREAD20";
 export const DELIVERY_FEE = 15;
 export const FREE_DELIVERY_OVER = 200;
 

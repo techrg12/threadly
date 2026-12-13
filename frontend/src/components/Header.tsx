@@ -38,7 +38,7 @@ const Header = () => {
     <header className="sticky top-0 z-100 border-b border-(--border) bg-white">
       <div className="bg-black h-9.5 flex justify-center items-center">
         <p className="text-[12px] md:text-[14px] text-white ">
-          Use code SHOP20 for 20% off. <Link to="/shop" className="underline">Shop Now</Link>
+          Use code THREAD20 for 20% off. <Link to="/shop" className="underline">Shop Now</Link>
         </p>
       </div>
       <Container className="flex items-center h-[76px] gap-3 lg:gap-[40px]">
@@ -49,7 +49,7 @@ const Header = () => {
           to="/"
           className="text-xl font-semibold text-(--text-h) no-underline"
         >
-          <span className="text-[20px] md:text-[32px] text-black font-bold">SHOP.CO</span>
+          <span className="text-[20px] md:text-[32px] text-black font-bold">Threadly</span>
         </Link>
         {/* For desktop */}
         <nav className="hidden lg:flex">

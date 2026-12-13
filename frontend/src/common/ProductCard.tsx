@@ -1,25 +1,33 @@
+import { Link } from "react-router-dom";
 import type { ProductCardProps } from "../types/Products";
-import StarRating from "./StarRatings"
-import { useNavigate } from "react-router-dom"
+import { formatPrice } from "../utils/Pricing";
+import StarRating from "./StarRatings";
 
 const ProductCard = ({ items }: ProductCardProps) => {
-  const { id, image, title, rating, price } = items
-  const navigate = useNavigate();
+  const { id, image, title, rating, price, originalPrice } = items;
+
   return (
-    <>
-      <div key={id} className="cursor-pointer group" onClick={() => { navigate(`/product/${id}`) }}>
-        <img src={image} alt="" className="h-[298px] w-[295px] rounded-[20px] transition-transform duration-300 group-hover:scale-[1.02]" />
-        <div className="mt-4 gap-2 flex flex-col">
-          <p>{title}</p>
-          <div className="flex gap-2 items-center">
-            <StarRating rating={rating} maxstars={5} />
-          </div>
-          <p>{price}</p>
-        </div>
+    <Link to={`/product/${id}`} className="group block w-full">
+      <div className="overflow-hidden rounded-[20px] bg-[#F0F0F0]">
+        <img
+          src={image}
+          alt={title}
+          loading="lazy"
+          className="aspect-square w-full object-cover transition-transform duration-300 group-hover:scale-105"
+        />
       </div>
+      <div className="mt-4 flex flex-col gap-2">
+        <p className="font-semibold text-black">{title}</p>
+        <StarRating rating={rating} showRating />
+        <p className="flex items-center gap-2 text-lg font-bold text-black">
+          {formatPrice(price)}
+          {originalPrice && (
+            <span className="text-black/30 line-through">{formatPrice(originalPrice)}</span>
+          )}
+        </p>
+      </div>
+    </Link>
+  );
+};
 
-    </ >
-  )
-}
-
-export default ProductCard
+export default ProductCard;

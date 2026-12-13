@@ -28,7 +28,7 @@ const StarRating = (props: StarRatingProps) => {
           </svg>
         );
       })}
-      {showRating && <span>{rating}\5</span>}
+      {showRating && <span>{rating}/5</span>}
     </div>
   )
 

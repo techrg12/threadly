@@ -1,17 +1,17 @@
-import { Suspense } from "react"
+import { Suspense } from "react";
 import { BrowserRouter, Route, Routes } from "react-router-dom";
 import Layout from "./components/Layout";
-import { Home, SingleProduct, Shop, PageNotFound, Cart, Checkout, Login, CreateAccount, NewArrivals, Brands, ContactUs, ComingSoon } from "./routes/LazyRoutes";
+import Loader from "./common/Loader";
+import {
+  Home, SingleProduct, Shop, PageNotFound, Cart, Checkout, Login, CreateAccount,
+  NewArrivals, Brands, ContactUs, Account, Orders, Info,
+} from "./routes/LazyRoutes";
 
 function App() {
   return (
     <BrowserRouter>
       <Layout>
-        <Suspense fallback={
-          <div>
-            <p className="text-center py-5 ">Loading...</p>
-          </div>
-        }>
+        <Suspense fallback={<Loader />}>
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/shop" element={<Shop />} />
@@ -21,29 +21,15 @@ function App() {
             <Route path="/cart" element={<Cart />} />
             <Route path="/checkout" element={<Checkout />} />
             <Route path="/contact" element={<ContactUs />} />
-            <Route path="/coming-soon" element={<ComingSoon />} />
-
-            {/* Footer Pages mapping to ComingSoon */}
-            <Route path="/about" element={<ComingSoon />} />
-            <Route path="/features" element={<ComingSoon />} />
-            <Route path="/work" element={<ComingSoon />} />
-            <Route path="/career" element={<ComingSoon />} />
-            <Route path="/delivery-details" element={<ComingSoon />} />
-            <Route path="/terms" element={<ComingSoon />} />
-            <Route path="/privacy" element={<ComingSoon />} />
-            <Route path="/account" element={<ComingSoon />} />
-            <Route path="/manage-deliveries" element={<ComingSoon />} />
-            <Route path="/orders" element={<ComingSoon />} />
-            <Route path="/payments" element={<ComingSoon />} />
-            <Route path="/ebooks" element={<ComingSoon />} />
-            <Route path="/tutorials" element={<ComingSoon />} />
-            <Route path="/blog" element={<ComingSoon />} />
-            <Route path="/youtube" element={<ComingSoon />} />
-
-            <Route path="*" element={<PageNotFound />} />
             <Route path="/login" element={<Login />} />
             <Route path="/register" element={<CreateAccount />} />
-            {/* Admin routes */}
+            <Route path="/account" element={<Account />} />
+            <Route path="/orders" element={<Orders />} />
+            <Route path="/about" element={<Info />} />
+            <Route path="/delivery-details" element={<Info />} />
+            <Route path="/terms" element={<Info />} />
+            <Route path="/privacy" element={<Info />} />
+            <Route path="*" element={<PageNotFound />} />
           </Routes>
         </Suspense>
       </Layout>

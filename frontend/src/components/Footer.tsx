@@ -86,7 +86,7 @@ const Footer = () => {
             </div>
             {columns.map((column) => (
               <div key={column.title} className="flex flex-col">
-                <span className="font-medium text-black mb-[26px]">{column.title}</span>
+                <span className="stitch mb-[20px] font-medium text-black">{column.title}</span>
                 <ul className="flex flex-col gap-[13px]">
                   {column.links.map((link) => (
                     <li key={link.to}>

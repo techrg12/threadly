@@ -47,7 +47,7 @@ const Shop = () => {
 
         <div className="lg:col-span-3">
           <div className="flex flex-wrap items-center justify-between gap-3">
-            <h1 className="text-[32px] font-bold text-black">Shop</h1>
+            <h1 className="stitch text-[32px] font-bold text-black">Shop</h1>
             <div className="flex flex-wrap items-center gap-3 text-sm">
               <span className="text-black/60">{results.length} products found</span>
               <select

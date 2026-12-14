@@ -73,7 +73,7 @@ const Home = () => {
       <div className="pt-18 pb-16 ">
         <Container>
           <div className="px-6 md:px-16 flex justify-center pt-[40px] md:pt-[80px] pb-[76px] flex-col bg-surface rounded-[40px]">
-            <h2 className="text-2xl md:text-4xl font-extrabold text-black mb-[64px] text-center leading-[36px]">Browse by dress style</h2>
+            <h2 className="stitch stitch-center text-2xl md:text-4xl font-extrabold text-black mb-[64px] text-center leading-[36px]">Browse by dress style</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
               <div className="relative bg-no-repeat bg-cover min-h-[289px] w-full lg:col-span-1 cursor-pointer hover:scale-[1.02] transition-transform duration-300" style={{ backgroundImage: `url(${category1})` }} onClick={() => { navigate('/shop?style=Casual') }}>
                 <span className="absolute top-[25px] left-[36px] text-[24px] md:text-[36px] font-bold text-black">Casual</span>
@@ -96,7 +96,7 @@ const Home = () => {
 
       <div className="pb-[50px] md:py-[80px]">
         <Container>
-          <h2 className="text-2xl md:text-4xl font-extrabold text-black mb-[24px] md:mb-[64px] leading-[36px]">What customers say</h2>
+          <h2 className="stitch text-2xl md:text-4xl font-extrabold text-black mb-[24px] md:mb-[64px] leading-[36px]">What customers say</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
             {userComments.map((items, index) => {
               return (

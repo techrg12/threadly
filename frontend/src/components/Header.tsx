@@ -72,7 +72,7 @@ const Header = () => {
                 <Link
                   to={link.to}
                   aria-current={isActive(link.to) ? "page" : undefined}
-                  className={`border-b pb-1 text-[15px] ${isActive(link.to) ? "border-black text-black" : "border-transparent text-black/60 hover:text-black"}`}
+                  className={`relative py-2 text-[15px] after:absolute after:inset-x-0 after:bottom-0 after:h-[3px] after:rounded-full after:bg-accent after:transition-transform ${isActive(link.to) ? "text-black after:scale-x-100" : "text-black/60 after:scale-x-0 hover:text-black hover:after:scale-x-100"}`}
                 >
                   {link.label}
                 </Link>
@@ -152,7 +152,7 @@ const Header = () => {
                   to={link.to}
                   onClick={() => setMenuOpen(false)}
                   aria-current={isActive(link.to) ? "page" : undefined}
-                  className={`block rounded-lg px-3 py-2 ${isActive(link.to) ? "bg-surface font-bold" : "text-black/60"}`}
+                  className={`block rounded-lg px-3 py-2 ${isActive(link.to) ? "border-l-4 border-accent bg-surface font-bold" : "text-black/60"}`}
                 >
                   {link.label}
                 </Link>

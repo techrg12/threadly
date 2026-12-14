@@ -60,7 +60,7 @@ const Banner = () => {
               type="button"
               aria-label={`Show slide ${index + 1}`}
               onClick={() => showSlide(index)}
-              className={`h-1.5 cursor-pointer rounded-full transition-all ${index === current ? "w-10 bg-black" : "w-4 bg-black/20"}`}
+              className={`h-1.5 cursor-pointer rounded-full transition-all ${index === current ? "w-10 bg-accent" : "w-4 bg-black/20"}`}
             />
           ))}
         </div>

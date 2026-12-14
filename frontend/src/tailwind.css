@@ -16,3 +16,18 @@ h1,
 h2 {
   letter-spacing: -0.02em;
 }
+
+/* "stitch": the short red line from the logo, used under headings */
+.stitch::after {
+  content: "";
+  display: block;
+  width: 36px;
+  height: 4px;
+  margin-top: 10px;
+  border-radius: 999px;
+  background: var(--color-accent);
+}
+
+.stitch-center::after {
+  margin-inline: auto;
+}

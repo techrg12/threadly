@@ -1,5 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <rect width="32" height="32" rx="9" fill="#141414"/>
-  <text x="14" y="23" font-family="Arial, sans-serif" font-size="21" font-weight="800" fill="#fff" text-anchor="middle">t</text>
-  <circle cx="23" cy="21" r="3" fill="#d92d20"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <rect width="48" height="48" rx="13" fill="#141414"/>
+  <!-- the thread: it draws the stem of a "t" and ends in a loop -->
+  <path d="M20 10v21c0 6 4 8 8 8 5 0 8-3 8-7s-3-6-6-5-3 5 1 8" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- the crossbar, stitched in red -->
+  <path d="M11 19h20" stroke="#d92d20" stroke-width="4" stroke-linecap="round"/>
 </svg>

@@ -15,3 +15,13 @@ export const createAccountSchema = z.object({
         message: "Passwords do not match",
         path: ["confirm_password"],
     });
+
+export const loginAccountSchema = z.object({
+    email: z.string().min(1, "Email is required").regex(emailRegex, "Invalid email address"),
+    password: z.string().min(1, "Password is required"),
+    remember_me: z.boolean().optional(),
+});
+
+export const forgotPasswordSchema = z.object({
+    email: z.string().min(1, "Email is required").regex(emailRegex, "Invalid email address")
+})

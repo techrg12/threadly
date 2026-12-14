@@ -8,7 +8,7 @@ import Header from "./Header";
 const Layout = ({ children }: LayoutProps) => {
   const { pathname } = useLocation();
   const toast = useToastStore((state) => state.message);
-  const isAuthPage = ["/login", "/register"].includes(pathname);
+  const isAuthPage = ["/login", "/register", "/forgot-password"].includes(pathname);
 
   // start every new page from the top
   useEffect(() => {

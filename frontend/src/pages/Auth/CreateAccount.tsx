@@ -57,16 +57,6 @@ const CreateAccount = () => {
             {/* Social Logins */}
             <SocialLogin />
 
-            {/* Divider */}
-            <div className="relative flex items-center justify-center my-5">
-              <div className="absolute inset-0 flex items-center">
-                <div className="w-full border-t border-neutral-100"></div>
-              </div>
-              <span className="relative px-4 text-xs font-semibold uppercase tracking-wider text-neutral-400 bg-white">
-                Or sign up with email
-              </span>
-            </div>
-
             {/* Form */}
             <form onSubmit={handleSubmit(onSubmit)} className="space-y-4">
               <div>

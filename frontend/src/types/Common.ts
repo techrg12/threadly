@@ -48,3 +48,21 @@ export interface StarRatingProps {
   maxstars?: number
   showRating?: boolean
 }
+
+export interface AuthBannerProps {
+  usePage?: string;
+}
+
+export interface CheckBoxProps {
+  checked?: boolean,
+  name: string,
+  error?: string,
+  onChange: (e: React.ChangeEvent<HTMLInputElement>) => void,
+  className?: string
+}
+
+export interface PageTransitionProps {
+  children: ReactNode;
+  className?: string;
+  style?: React.CSSProperties
+}

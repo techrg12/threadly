@@ -3,7 +3,7 @@ import { BrowserRouter, Route, Routes } from "react-router-dom";
 import Layout from "./components/Layout";
 import Loader from "./common/Loader";
 import {
-  Home, SingleProduct, Shop, PageNotFound, Cart, Checkout, Login, CreateAccount,
+  Home, SingleProduct, Shop, PageNotFound, Cart, Checkout, Login, CreateAccount, ForgotPassword,
   NewArrivals, Brands, ContactUs, Account, Orders, Info,
 } from "./routes/LazyRoutes";
 
@@ -23,6 +23,7 @@ function App() {
             <Route path="/contact" element={<ContactUs />} />
             <Route path="/login" element={<Login />} />
             <Route path="/register" element={<CreateAccount />} />
+            <Route path="/forgot-password" element={<ForgotPassword />} />
             <Route path="/account" element={<Account />} />
             <Route path="/orders" element={<Orders />} />
             <Route path="/about" element={<Info />} />
